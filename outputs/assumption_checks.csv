@@ -1,0 +1,7 @@
+Test,Statistic,P_value,Result
+Breusch-Pagan (Heteroscedasticity),7.511178578753658,0.5840549548645282,Homoscedasticity
+White (Heteroscedasticity),94.98629751161434,0.00048396111361951206,Heteroscedasticity
+Shapiro-Wilk (Normality),0.9381938565380432,4.367473560896602e-05,Non-normal
+Jarque-Bera (Normality),41.63454153425449,9.102782743932036e-10,Non-normal
+Kolmogorov-Smirnov (Normality),0.10200820890780699,0.16685396353535809,Normal
+Durbin-Watson (Independence),2.2779816219352536,,No autocorrelation

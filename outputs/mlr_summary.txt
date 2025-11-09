@@ -1,0 +1,33 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        Life_Expectancy   R-squared:                       0.890
+Model:                            OLS   Adj. R-squared:                  0.880
+Method:                 Least Squares   F-statistic:                     95.07
+Date:                Sun, 09 Nov 2025   Prob (F-statistic):           1.26e-46
+Time:                        23:25:43   Log-Likelihood:                -143.59
+No. Observations:                 116   AIC:                             307.2
+Df Residuals:                     106   BIC:                             334.7
+Df Model:                           9                                         
+Covariance Type:            nonrobust                                         
+==================================================================================================
+                                     coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------------------------
+const                             71.3888      0.081    880.917      0.000      71.228      71.549
+GDP_Per_Capita                    -0.1625      0.233     -0.698      0.487      -0.624       0.299
+Healthcare_Expenditure_Percent     0.1825      0.356      0.513      0.609      -0.522       0.887
+Literacy_Rate                      0.5466      0.161      3.387      0.001       0.227       0.867
+Infant_Mortality_Rate             -1.0914      0.159     -6.854      0.000      -1.407      -0.776
+Unemployment_Rate                  0.2750      0.096      2.865      0.005       0.085       0.465
+Hospital_Beds_Per_1000            -0.6775      0.606     -1.117      0.266      -1.880       0.525
+Doctors_Per_1000                   1.2947      0.445      2.907      0.004       0.412       2.178
+Urbanization_Rate                  0.1249      0.152      0.823      0.412      -0.176       0.426
+Poverty_Rate                      -0.0769      0.139     -0.555      0.580      -0.352       0.198
+==============================================================================
+Omnibus:                       26.551   Durbin-Watson:                   2.278
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               41.635
+Skew:                          -1.067   Prob(JB):                     9.10e-10
+Kurtosis:                       5.015   Cond. No.                         22.4
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
